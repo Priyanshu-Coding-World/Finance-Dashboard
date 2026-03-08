@@ -1,0 +1,178 @@
+Create a complete FULL STACK web application for a final year BCA project.
+
+Project Title:
+MindCare – AI Mental Health Support Chatbot
+
+Goal:
+A simple mental health chatbot that provides emotional support, mood tracking, and mental wellness tips. The system should be beginner-friendly but visually impressive.
+
+TECH STACK
+
+Frontend:
+HTML
+CSS
+JavaScript
+Modern responsive UI
+
+Backend:
+Node.js
+Express.js
+
+Database:
+MongoDB
+
+FEATURES
+
+1. Chatbot Interface
+Create a modern chat interface similar to WhatsApp or ChatGPT.
+
+Include:
+- Chat message bubbles
+- Input field
+- Send button
+- Typing animation
+- Auto scroll
+- Timestamp for messages
+
+User messages appear on right.
+Bot messages appear on left.
+
+Use calming colors:
+Light blue
+Lavender
+White
+
+Rounded UI with smooth animations.
+
+2. Chatbot Intelligence (Server Side)
+
+Create a rule-based chatbot in the backend.
+
+Detect emotional keywords:
+
+sad
+stressed
+depressed
+anxious
+lonely
+tired
+happy
+
+Example responses:
+
+sad:
+"I'm sorry you're feeling sad. Remember that emotions change with time. Would you like to try a breathing exercise?"
+
+stress:
+"Let's try a breathing exercise. Inhale for 4 seconds, hold for 4 seconds, exhale for 4 seconds."
+
+lonely:
+"You are not alone. I'm here to listen. Do you want to talk about what's bothering you?"
+
+happy:
+"I'm glad you're feeling happy today! Keep doing things that bring you joy."
+
+If no keyword detected:
+"I'm here to listen. Tell me more about how you're feeling."
+
+3. Mood Tracker
+
+Add mood buttons:
+
+Happy 🙂
+Neutral 😐
+Sad 😔
+
+Store mood in MongoDB database.
+
+Each record should include:
+userMood
+date
+timestamp
+
+4. Positive Affirmation
+
+Add a button:
+
+"Give me a positive affirmation"
+
+Randomly return affirmations like:
+
+"You are stronger than you think."
+"Every day is a new opportunity."
+"You deserve peace and happiness."
+
+5. Database
+
+Create MongoDB collections:
+
+messages
+moods
+
+messages schema:
+userMessage
+botResponse
+timestamp
+
+moods schema:
+mood
+date
+
+6. API Routes
+
+POST /chat
+Process user message and return bot response.
+
+POST /mood
+Save user mood.
+
+GET /affirmation
+Return random affirmation.
+
+7. Folder Structure
+
+project/
+ ├── frontend
+ │    ├── index.html
+ │    ├── style.css
+ │    └── script.js
+ │
+ ├── backend
+ │    ├── server.js
+ │    ├── routes
+ │    ├── models
+ │    └── controllers
+ │
+ └── database
+      └── MongoDB connection
+
+8. UI Design
+
+Centered chat card
+Gradient background
+Soft shadows
+Rounded message bubbles
+Typing animation for bot
+
+9. Comments
+
+Add clear comments in code explaining:
+frontend
+backend
+database
+API routes
+
+So it can be explained easily in a viva.
+
+10. Extra UI Features
+
+Add:
+
+typing indicator
+chat animation
+auto-scroll messages
+mobile responsive layout
+
+IMPORTANT
+
+Keep the logic simple and beginner-friendly but the UI should look modern and impressive.
